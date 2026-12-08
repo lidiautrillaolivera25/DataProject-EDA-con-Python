@@ -18,7 +18,7 @@ graficos/         11 gráficos generados (PNG)
 
 ```
 pip install pandas matplotlib seaborn openpyxl
-python src/eda_banco.py
+python datos/eda_banco.ipynb
 ```
 
 El script debe lanzarse desde la carpeta principal del repositorio. El notebook `notebooks/eda_banco.ipynb` se abre con Jupyter (por ejemplo, desde Anaconda) y se ejecuta celda a celda.
